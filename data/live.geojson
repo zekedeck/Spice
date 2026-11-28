@@ -1,85 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-11-28T12:32:12.585085Z",
-    "total_pins": 19
+    "generated_at": "2026-11-28T20:36:03.807239Z",
+    "total_pins": 20
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.981,
-          40.777
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:e6w4tri2jynofj5svyhfxqn3/app.bsky.feed.post/3n3aj36btk22b",
-        "handle": "replaye.bsky.social",
-        "text": "Trump takes Thanksgiving swipe at New York Times reporter: ‘Lowlife’ \nreplaye.com/trump-takes-...\n\n#News #Trump #DonaldTrump #DavidSanger #LowLife",
-        "created_at": "2026-11-26T20:26:30.721Z",
-        "source": "https://bsky.app/profile/replaye.bsky.social/post/3n3aj36btk22b",
-        "mapped_location": "New York Times",
-        "precision_level": "address",
-        "location_text": "New York Times",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.9803178,
-          40.748337
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:sgtmbqwyilupjiz6g3nlchuk/app.bsky.feed.post/3n3aj5hcym22s",
-        "handle": "yuuiko7.bsky.social",
-        "text": "$58M penthouse flip in under a year — billionaire-to-billionaire real estate at its finest.\n\n- Ken Griffin sells his 8,500 sq ft Park Avenue penthouse for $58M\n- Bought it from Julia Koch for $45M in 2025 — $13M gain\n- Buyer: New York Jets owner Woody Johnson",
-        "created_at": "2026-11-26T20:27:47.304Z",
-        "source": "https://bsky.app/profile/yuuiko7.bsky.social/post/3n3aj5hcym22s",
-        "mapped_location": "Park Avenue, Murray Hill, Manhattan Community Board 6, Manhattan, New York County, New York, 10016, United States",
-        "precision_level": "unclassified",
-        "location_text": "ft Park Avenue",
-        "confidence": 0.64,
-        "address_type": "primary",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0060152,
-          40.7127281
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:aaup6lbmazopqqpo72p67255/app.bsky.feed.post/3n3ajdlgvpc23",
-        "handle": "sabrinajade15.bsky.social",
-        "text": "Wowza! Insane weather in NYC today... I had the brilliant idea of walking the store...won't be doing that again lol",
-        "created_at": "2026-11-26T20:31:12.948Z",
-        "source": "https://bsky.app/profile/sabrinajade15.bsky.social/post/3n3ajdlgvpc23",
-        "mapped_location": "New York, United States",
-        "precision_level": "state",
-        "location_text": "NYC",
-        "confidence": 0.43,
-        "address_type": "administrative",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.1
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -480,6 +405,106 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:vwgwg2agbyoycbronpiy3r2l/app.bsky.feed.post/3n3fkaad5kk2d",
+        "handle": "juanpablodejesus.bsky.social",
+        "text": "Meanwhile in Times Square New York City the latest exotic cuisine from the street vendors 🤔🧠💎🤣🤣🤣🔥🔥🔥🔥🔥. Palabra de Dios 👑🔥👽🛸✝️",
+        "created_at": "2026-11-28T20:30:33.066Z",
+        "source": "https://bsky.app/profile/juanpablodejesus.bsky.social/post/3n3fkaad5kk2d",
+        "mapped_location": "Times Square New York City",
+        "precision_level": "address",
+        "location_text": "Times Square New York City",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998,
+          40.73
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:yt5tgxfrprhjfqlszvramt2y/app.bsky.feed.post/3n3fkbdqvtc2m",
+        "handle": "stevenedwardjones.bsky.social",
+        "text": "Looking forward to this discussion at CUNY Grad Center in New York! (Tuesday, December 1, 5:00PM.)",
+        "created_at": "2026-11-28T20:31:10.203Z",
+        "source": "https://bsky.app/profile/stevenedwardjones.bsky.social/post/3n3fkbdqvtc2m",
+        "mapped_location": "CUNY Grad Center",
+        "precision_level": "address",
+        "location_text": "CUNY Grad Center",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.713
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:oyxyojrobamuuitq7hhjzz45/app.bsky.feed.post/3n3fkif5qes2p",
+        "handle": "mightycw.bsky.social",
+        "text": "the fact that Home Alone 2 is such a tired retread of the original in its New York City setting only underscores what a towering achievement Gremlins 2 is",
+        "created_at": "2026-11-28T20:35:06.568Z",
+        "source": "https://bsky.app/profile/mightycw.bsky.social/post/3n3fkif5qes2p",
+        "mapped_location": "its New York City",
+        "precision_level": "address",
+        "location_text": "its New York City",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945,
+          40.684
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:5b52j7bfya4heoo2yodrdvjq/app.bsky.feed.post/3n3fkij6ygk2i",
+        "handle": "brooklynbriefly.bsky.social",
+        "text": "A 15-year-old boy died after being found unconscious and unresponsive in bed at Crossroads Juvenile Center in Brooklyn.\n",
+        "created_at": "2026-11-28T20:35:10.728Z",
+        "source": "https://bsky.app/profile/brooklynbriefly.bsky.social/post/3n3fkij6ygk2i",
+        "mapped_location": "Crossroads Juvenile Center",
+        "precision_level": "address",
+        "location_text": "Crossroads Juvenile Center",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-11-28T20:36:03.848474Z",
-    "total_pins": 10
+    "generated_at": "2026-11-29T01:40:02.470473Z",
+    "total_pins": 15
   },
   "features": [
     {
@@ -255,6 +255,134 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.987,
+          40.748
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xhki4mlbsinrtzyz5pyg63dd/app.bsky.feed.post/3n3g3ajwflc2b",
+        "handle": "jazyjef.bsky.social",
+        "text": "Hugh Masekela, Village Gate, NYC, 1966\n\n📸 Francine Winham",
+        "created_at": "2026-11-29T01:34:56.745Z",
+        "source": "https://bsky.app/profile/jazyjef.bsky.social/post/3n3g3ajwflc2b",
+        "mapped_location": "Village Gate",
+        "precision_level": "address",
+        "location_text": "Village Gate",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.969,
+          40.779
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:dwe7mlst6dwff2uiw4uoru2c/app.bsky.feed.post/3n3g3axzoyc2n",
+        "handle": "marco-place.bsky.social",
+        "text": "Rather than fight the post-Thanksgiving Day Parade Crowds on the subway, I decided to have a peaceful walk in the Park and check out the new benches at Bethesda Terrace. Autumn in New York!\n\n#CentralPark #NYC #AutumnInNY #AngelOfTheWaters #EmmaStebbins #BethesdaTerrace #WollmanRink",
+        "created_at": "2026-11-29T01:35:11.517Z",
+        "source": "https://bsky.app/profile/marco-place.bsky.social/post/3n3g3axzoyc2n",
+        "mapped_location": "Bethesda Terrace",
+        "precision_level": "address",
+        "location_text": "Bethesda Terrace",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.873,
+          40.777
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
+        "handle": "mrwclarkson.bsky.social",
+        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
+        "created_at": "2026-11-29T01:38:50.472Z",
+        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
+        "mapped_location": "La Guardia",
+        "precision_level": "address",
+        "location_text": "La Guardia",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "New York's, New York's LaGuardia Airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
+        "handle": "mrwclarkson.bsky.social",
+        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
+        "created_at": "2026-11-29T01:38:50.472Z",
+        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "New York's",
+        "confidence": 0.49,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "La Guardia, New York's LaGuardia Airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.874,
+          40.777
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
+        "handle": "mrwclarkson.bsky.social",
+        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
+        "created_at": "2026-11-29T01:38:50.472Z",
+        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
+        "mapped_location": "New York's LaGuardia Airport",
+        "precision_level": "address",
+        "location_text": "New York's LaGuardia Airport",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "La Guardia, New York's"
       }
     }
   ]

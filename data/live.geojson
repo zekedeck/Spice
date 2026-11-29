@@ -1,35 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-11-29T09:35:48.093523Z",
-    "total_pins": 27
+    "generated_at": "2026-11-29T18:19:16.895698Z",
+    "total_pins": 31
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.987,
-          40.749
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ndjdmq6yfdkm7psa7ncumn5k/app.bsky.feed.post/3n3c6kdbrcpa2",
-        "handle": "mtaupdates.stefanbohacek.online.ap.brid.gy",
-        "text": "34 St-Hudson Yards-bound 7, 7 express trains are delayed while we remove a train with a mechanical problem from service at Mets-Willets Point.\n\nFor latest updates, visit new.mta.info/agency/new-y… and mta.info. #nyc #mta #subway",
-        "created_at": "2026-11-27T12:23:25.000Z",
-        "source": "https://bsky.app/profile/mtaupdates.stefanbohacek.online.ap.brid.gy/post/3n3c6kdbrcpa2",
-        "mapped_location": "Mets-Willets Point",
-        "precision_level": "address",
-        "location_text": "Mets-Willets Point",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -685,6 +660,131 @@
         "borough_conflict": false,
         "specificity_score": 0.3,
         "other_locations": "Fordham Heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945,
+          40.788
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:rswqppottbkzxnetlqrc2e76/app.bsky.feed.post/3n3hszor4n22w",
+        "handle": "ginamurrell1.blacksky.app",
+        "text": "TODAY! The Free Store at Astoria Food Pantry, 25-82 Steinway St (nearer 28th Ave) is accepting clothing donations (clean, warm, seasonally appropriate) until 2PM. Right now, helpful and friendly masked volunteers inside are busy accepting and sorting donations. #MutualAid #Queens #NYC",
+        "created_at": "2026-11-29T18:13:16.471Z",
+        "source": "https://bsky.app/profile/ginamurrell1.blacksky.app/post/3n3hszor4n22w",
+        "mapped_location": "Astoria Food Pantry",
+        "precision_level": "address",
+        "location_text": "Astoria Food Pantry",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.713
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:masdorafzevlqalzyhusuree/app.bsky.feed.post/3n3ht25q7os2m",
+        "handle": "karenc.bsky.social",
+        "text": "I did a (true labor of love) thing!. My first chapbook! GIRL IN THE CITY.  A coming of age 'novella in flash' set in 1970’s New York City. \nIf anyone wants to check it out out you can find the paperback here: www.lulu.com/shop/karen-c...\nand ebook here: www.lulu.com/shop/karen-c...\n\n🍎🏙️🚖💃🏻🪩",
+        "created_at": "2026-11-29T18:13:32.166Z",
+        "source": "https://bsky.app/profile/karenc.bsky.social/post/3n3ht25q7os2m",
+        "mapped_location": "1970’s New York City",
+        "precision_level": "address",
+        "location_text": "1970’s New York City",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.969,
+          40.66
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:h2rct3mll3acqlwmf3t6ovzg/app.bsky.feed.post/3n3ht2ry44c2t",
+        "handle": "thinkdeeply.today",
+        "text": "Winter wrens are hard to catch on camera. Prospect Park was designed by Olmsted and Vaux, who also made Central Park, and opened in 1867.",
+        "created_at": "2026-11-29T18:13:53.406Z",
+        "source": "https://bsky.app/profile/thinkdeeply.today/post/3n3ht2ry44c2t",
+        "mapped_location": "Prospect Park",
+        "precision_level": "address",
+        "location_text": "Prospect Park",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:q6eqmuw6vakdjtjxd2utpdbg/app.bsky.feed.post/3n3ht2yx6cc2v",
+        "handle": "reraroy28.bsky.social",
+        "text": "A seventy four foot Norway Spruce from Massachusetts has arrived at Rockefeller Center. The twelve ton holiday tree is now being decorated with thousands of lights in New York City. #RockefellerTree #NYC",
+        "created_at": "2026-11-29T18:14:00.635Z",
+        "source": "https://bsky.app/profile/reraroy28.bsky.social/post/3n3ht2yx6cc2v",
+        "mapped_location": "Rockefeller Center",
+        "precision_level": "address",
+        "location_text": "Rockefeller Center",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.012,
+          40.707
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:gchmzqms7ibr2fkpzggmufoe/app.bsky.feed.post/3n3ht5j7u2f2d",
+        "handle": "dailykos.com",
+        "text": "Melania’s new project is an invite-only club for female executives, launched at the New York Stock Exchange. \n\nwww.dailykos.com/stories/2026...",
+        "created_at": "2026-11-29T18:15:24.055Z",
+        "source": "https://bsky.app/profile/dailykos.com/post/3n3ht5j7u2f2d",
+        "mapped_location": "the New York Stock Exchange",
+        "precision_level": "address",
+        "location_text": "the New York Stock Exchange",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
       }
     }
   ]

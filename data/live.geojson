@@ -1,185 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-11-29T18:19:16.895698Z",
-    "total_pins": 31
+    "generated_at": "2026-11-30T00:27:39.394842Z",
+    "total_pins": 27
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ccqezsr5bu3daqm522s7d3kk/app.bsky.feed.post/3n3d5aesb3s2s",
-        "handle": "craighamilton.bsky.social",
-        "text": "I’m no football expert. I’m just a gobshite like the rest of you. And even a stopped clock, and all that…\n\n..but I did say this back in August about Chelsea and Alonso.",
-        "created_at": "2026-11-27T21:32:39.623Z",
-        "source": "https://bsky.app/profile/craighamilton.bsky.social/post/3n3d5aesb3s2s",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.013,
-          40.712
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:cvol2hulctq4asvohnun6nus/app.bsky.feed.post/3n3d5ckdacs2l",
-        "handle": "travertin.bsky.social",
-        "text": "Ribbed Steel Arches and Marble Concourse \n📍The Oculus, World Trade Center, New York City\n📷Patrick Sullivan\n#architecture #streetphotography #street #photography #flickr flic.kr/p/2sKJ8oQ",
-        "created_at": "2026-11-27T21:33:52.543Z",
-        "source": "https://bsky.app/profile/travertin.bsky.social/post/3n3d5ckdacs2l",
-        "mapped_location": "The Oculus, World Trade Center, New York City",
-        "precision_level": "address",
-        "location_text": "The Oculus, World Trade Center, New York City",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.986,
-          40.748
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:plkct7me6inljknhjyrphjcl/app.bsky.feed.post/3n3d5dokvos24",
-        "handle": "stevewillshan.bsky.social",
-        "text": "Oh interesting. This looks like the same Link render you'd get on the gift bags at Nintendo Store New York. Kind of a hybred design Link, with the OoT pose and the smoother white tights, but the chainmail and details more similar to Twilight Princess Link.",
-        "created_at": "2026-11-27T21:34:30.528Z",
-        "source": "https://bsky.app/profile/stevewillshan.bsky.social/post/3n3d5dokvos24",
-        "mapped_location": "Nintendo Store New York",
-        "precision_level": "address",
-        "location_text": "Nintendo Store New York",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ykwfob2boall5b6synbaylrb/app.bsky.feed.post/3n3d5eai5gs2r",
-        "handle": "enaro47.bsky.social",
-        "text": "I'd want him to do well, but not at Chelsea.",
-        "created_at": "2026-11-27T21:34:49.328Z",
-        "source": "https://bsky.app/profile/enaro47.bsky.social/post/3n3d5eai5gs2r",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:t5mljy3uv6caeya32by7gy26/app.bsky.feed.post/3n3d5kg4o7c2l",
-        "handle": "jackieando.bsky.social",
-        "text": "Hope we don’t go in for Chelsea’s left back 👀",
-        "created_at": "2026-11-27T21:38:16.568Z",
-        "source": "https://bsky.app/profile/jackieando.bsky.social/post/3n3d5kg4o7c2l",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:nu5xkdthhkesobdae6icde44/app.bsky.feed.post/3n3d5lvorac24",
-        "handle": "shewithcapitalv.bsky.social",
-        "text": "Thoughts and prayers for Xabi Alonso and his managerial career at Chelsea if the score stays like this .... 😬",
-        "created_at": "2026-11-27T21:39:06.442Z",
-        "source": "https://bsky.app/profile/shewithcapitalv.bsky.social/post/3n3d5lvorac24",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:bn4rh6nklnkd5kzuxeemobam/app.bsky.feed.post/3n3d5mc55bs2d",
-        "handle": "weststandtone.com",
-        "text": "Laugh at Chelsea’s expense?\n\nAlways a joy.",
-        "created_at": "2026-11-27T21:39:19.498Z",
-        "source": "https://bsky.app/profile/weststandtone.com/post/3n3d5mc55bs2d",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -785,6 +610,81 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:kq7mcdcobw6fv42auxzkavda/app.bsky.feed.post/3n3ihpo4elk2p",
+        "handle": "austinabsmanmiller.bsky.social",
+        "text": "If I were a millionaire (cmon book royalties) I would live there. I did a show that rehearsed in NY for 3 weeks. I stayed on a buddy’s couch in Hell’s Kitchen in a room where I could touch each wall at once. That was enough New York for me.",
+        "created_at": "2026-11-30T00:23:28.829Z",
+        "source": "https://bsky.app/profile/austinabsmanmiller.bsky.social/post/3n3ihpo4elk2p",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "NY",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0083944,
+          40.7051445
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:ldjixk3mzgabe5khjjcpdcep/app.bsky.feed.post/3n3ihps7yis2t",
+        "handle": "fdrtoday.bsky.social",
+        "text": "The Day The Lights Turned On\nNYT\nSeptember 4, 1882\n\nThe Pearl Street power station opens for business\n\nWhen Thomas Edison first lit up the Financial District, it opened up the night and birthed the modern technological age\n\nbit.ly/4jgtgA9",
+        "created_at": "2026-11-30T00:23:33.144Z",
+        "source": "https://bsky.app/profile/fdrtoday.bsky.social/post/3n3ihps7yis2t",
+        "mapped_location": "Pearl Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10038, United States",
+        "precision_level": "unclassified",
+        "location_text": "Pearl Street",
+        "confidence": 0.64,
+        "address_type": "residential",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xwnyl24ey7bojywypjpkopy5/app.bsky.feed.post/3n3iht3e2vc26",
+        "handle": "puppyraccoon.bsky.social",
+        "text": "I want to go to PARTIES in Philly! I look at NYC's gay scene and I'm so jealous. Club Philly is amazing but that's only one and I overheat so easy 🥵 Am I just missing the invite? I promise I'm a cool chill normal dog!!",
+        "created_at": "2026-11-30T00:25:23.361Z",
+        "source": "https://bsky.app/profile/puppyraccoon.bsky.social/post/3n3iht3e2vc26",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "NYC",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
       }
     }
   ]

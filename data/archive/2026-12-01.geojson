@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "generated_at": "2026-12-01T11:03:24.512046Z",
+    "total_pins": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.963,
+          40.779
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:ckcc253k4ujdfbw54vfqjef2/app.bsky.feed.post/3n3m3rc5m6w2f",
+        "handle": "wikipotd.bsky.social",
+        "text": "Camp: Notes on Fashionwas an exhibition held at theMetropolitan Museum of Artin New York from May to September2019. Curated byAndrew Bolton, the exhibition explored thecamp...\n\n📷 Foto: Unbekannt\n\nCreative Commons Attribution-ShareAlike 4.0 License\nWikipedia POTD\n#DailyPic #History #Science",
+        "created_at": "2026-12-01T11:00:17.322538+00:00",
+        "source": "https://bsky.app/profile/wikipotd.bsky.social/post/3n3m3rc5m6w2f",
+        "mapped_location": "theMetropolitan Museum",
+        "precision_level": "address",
+        "location_text": "theMetropolitan Museum",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945,
+          40.807
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:dlfztqw6svsdj2rz3kznoxvx/app.bsky.feed.post/3n3m3uvcvvk2j",
+        "handle": "nyfactexchange.bsky.social",
+        "text": "Families building gingerbread trees at the Museum of the City of New York in East Harlem on December 12 will also see the bakers’ gingerbread model of Little Island. The museum encourages advance registration. #Manhattan #NYC #NYCNews #events",
+        "created_at": "2026-12-01T11:02:18.144Z",
+        "source": "https://bsky.app/profile/nyfactexchange.bsky.social/post/3n3m3uvcvvk2j",
+        "mapped_location": "the Museum of the City of New York",
+        "precision_level": "address",
+        "location_text": "the Museum of the City of New York",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    }
+  ]
+}

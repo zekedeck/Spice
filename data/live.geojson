@@ -1,190 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-11-30T22:08:18.003065Z",
-    "total_pins": 16
+    "generated_at": "2026-12-01T11:03:24.505490Z",
+    "total_pins": 11
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.987,
-          40.748
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:xhki4mlbsinrtzyz5pyg63dd/app.bsky.feed.post/3n3g3ajwflc2b",
-        "handle": "jazyjef.bsky.social",
-        "text": "Hugh Masekela, Village Gate, NYC, 1966\n\n📸 Francine Winham",
-        "created_at": "2026-11-29T01:34:56.745Z",
-        "source": "https://bsky.app/profile/jazyjef.bsky.social/post/3n3g3ajwflc2b",
-        "mapped_location": "Village Gate",
-        "precision_level": "address",
-        "location_text": "Village Gate",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.969,
-          40.779
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:dwe7mlst6dwff2uiw4uoru2c/app.bsky.feed.post/3n3g3axzoyc2n",
-        "handle": "marco-place.bsky.social",
-        "text": "Rather than fight the post-Thanksgiving Day Parade Crowds on the subway, I decided to have a peaceful walk in the Park and check out the new benches at Bethesda Terrace. Autumn in New York!\n\n#CentralPark #NYC #AutumnInNY #AngelOfTheWaters #EmmaStebbins #BethesdaTerrace #WollmanRink",
-        "created_at": "2026-11-29T01:35:11.517Z",
-        "source": "https://bsky.app/profile/marco-place.bsky.social/post/3n3g3axzoyc2n",
-        "mapped_location": "Bethesda Terrace",
-        "precision_level": "address",
-        "location_text": "Bethesda Terrace",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.873,
-          40.777
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
-        "handle": "mrwclarkson.bsky.social",
-        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
-        "created_at": "2026-11-29T01:38:50.472Z",
-        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
-        "mapped_location": "La Guardia",
-        "precision_level": "address",
-        "location_text": "La Guardia",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "New York's, New York's LaGuardia Airport"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0060152,
-          40.7127281
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
-        "handle": "mrwclarkson.bsky.social",
-        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
-        "created_at": "2026-11-29T01:38:50.472Z",
-        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
-        "mapped_location": "New York, United States",
-        "precision_level": "state",
-        "location_text": "New York's",
-        "confidence": 0.49,
-        "address_type": "administrative",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "La Guardia, New York's LaGuardia Airport"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.874,
-          40.777
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:iwiteb65cgzdml6wjrnmzu7b/app.bsky.feed.post/3n3g3hit7lc2u",
-        "handle": "mrwclarkson.bsky.social",
-        "text": " My mistake, it was La Guardia.\"Two U.S. air traffic controllers at New York's LaGuardia Airport allegedly left work roughly an hour early on the night of March 22, 2026, before a fatal runway collision between an Air Canada Express flight a fire truck that killed two pilots and injured dozens.\"",
-        "created_at": "2026-11-29T01:38:50.472Z",
-        "source": "https://bsky.app/profile/mrwclarkson.bsky.social/post/3n3g3hit7lc2u",
-        "mapped_location": "New York's LaGuardia Airport",
-        "precision_level": "address",
-        "location_text": "New York's LaGuardia Airport",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "La Guardia, New York's"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.876,
-          40.844
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wme7jrnbtbfzsurmutdxpmnw/app.bsky.feed.post/3n3gvt5ccge2v",
-        "handle": "howardweiss.bsky.social",
-        "text": "🗞️ New on NYC In Focus: NYC Right Now, 4:29 AM: Developing: Barricaded person in Fordham Heights, Bronx + 2 More\n\nNYPD radio reported a barricaded person at 2200 block of Walton Avenue in Fordham Heights,…\n\nRead the full story → https://nycinfocus.com/2026/11/29/nyc-right-now-nov-29-2026-4-29-am/",
-        "created_at": "2026-11-29T09:30:38Z",
-        "source": "https://bsky.app/profile/howardweiss.bsky.social/post/3n3gvt5ccge2v",
-        "mapped_location": "Fordham Heights",
-        "precision_level": "address",
-        "location_text": "Fordham Heights",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "Walton Avenue"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.892,
-          40.843
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wme7jrnbtbfzsurmutdxpmnw/app.bsky.feed.post/3n3gvt5ccge2v",
-        "handle": "howardweiss.bsky.social",
-        "text": "🗞️ New on NYC In Focus: NYC Right Now, 4:29 AM: Developing: Barricaded person in Fordham Heights, Bronx + 2 More\n\nNYPD radio reported a barricaded person at 2200 block of Walton Avenue in Fordham Heights,…\n\nRead the full story → https://nycinfocus.com/2026/11/29/nyc-right-now-nov-29-2026-4-29-am/",
-        "created_at": "2026-11-29T09:30:38Z",
-        "source": "https://bsky.app/profile/howardweiss.bsky.social/post/3n3gvt5ccge2v",
-        "mapped_location": "Walton Avenue",
-        "precision_level": "address",
-        "location_text": "Walton Avenue",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "Fordham Heights"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -406,6 +226,56 @@
         "confidence": 0.64,
         "address_type": "residential",
         "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.963,
+          40.779
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:ckcc253k4ujdfbw54vfqjef2/app.bsky.feed.post/3n3m3rc5m6w2f",
+        "handle": "wikipotd.bsky.social",
+        "text": "Camp: Notes on Fashionwas an exhibition held at theMetropolitan Museum of Artin New York from May to September2019. Curated byAndrew Bolton, the exhibition explored thecamp...\n\n📷 Foto: Unbekannt\n\nCreative Commons Attribution-ShareAlike 4.0 License\nWikipedia POTD\n#DailyPic #History #Science",
+        "created_at": "2026-12-01T11:00:17.322538+00:00",
+        "source": "https://bsky.app/profile/wikipotd.bsky.social/post/3n3m3rc5m6w2f",
+        "mapped_location": "theMetropolitan Museum",
+        "precision_level": "address",
+        "location_text": "theMetropolitan Museum",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945,
+          40.807
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:dlfztqw6svsdj2rz3kznoxvx/app.bsky.feed.post/3n3m3uvcvvk2j",
+        "handle": "nyfactexchange.bsky.social",
+        "text": "Families building gingerbread trees at the Museum of the City of New York in East Harlem on December 12 will also see the bakers’ gingerbread model of Little Island. The museum encourages advance registration. #Manhattan #NYC #NYCNews #events",
+        "created_at": "2026-12-01T11:02:18.144Z",
+        "source": "https://bsky.app/profile/nyfactexchange.bsky.social/post/3n3m3uvcvvk2j",
+        "mapped_location": "the Museum of the City of New York",
+        "precision_level": "address",
+        "location_text": "the Museum of the City of New York",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
       }

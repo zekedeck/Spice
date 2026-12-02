@@ -1,210 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-01T11:03:24.505490Z",
-    "total_pins": 11
+    "generated_at": "2026-12-02T08:39:29.893656Z",
+    "total_pins": 5
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.945,
-          40.788
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:rswqppottbkzxnetlqrc2e76/app.bsky.feed.post/3n3hszor4n22w",
-        "handle": "ginamurrell1.blacksky.app",
-        "text": "TODAY! The Free Store at Astoria Food Pantry, 25-82 Steinway St (nearer 28th Ave) is accepting clothing donations (clean, warm, seasonally appropriate) until 2PM. Right now, helpful and friendly masked volunteers inside are busy accepting and sorting donations. #MutualAid #Queens #NYC",
-        "created_at": "2026-11-29T18:13:16.471Z",
-        "source": "https://bsky.app/profile/ginamurrell1.blacksky.app/post/3n3hszor4n22w",
-        "mapped_location": "Astoria Food Pantry",
-        "precision_level": "address",
-        "location_text": "Astoria Food Pantry",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.713
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:masdorafzevlqalzyhusuree/app.bsky.feed.post/3n3ht25q7os2m",
-        "handle": "karenc.bsky.social",
-        "text": "I did a (true labor of love) thing!. My first chapbook! GIRL IN THE CITY.  A coming of age 'novella in flash' set in 1970’s New York City. \nIf anyone wants to check it out out you can find the paperback here: www.lulu.com/shop/karen-c...\nand ebook here: www.lulu.com/shop/karen-c...\n\n🍎🏙️🚖💃🏻🪩",
-        "created_at": "2026-11-29T18:13:32.166Z",
-        "source": "https://bsky.app/profile/karenc.bsky.social/post/3n3ht25q7os2m",
-        "mapped_location": "1970’s New York City",
-        "precision_level": "address",
-        "location_text": "1970’s New York City",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.969,
-          40.66
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:h2rct3mll3acqlwmf3t6ovzg/app.bsky.feed.post/3n3ht2ry44c2t",
-        "handle": "thinkdeeply.today",
-        "text": "Winter wrens are hard to catch on camera. Prospect Park was designed by Olmsted and Vaux, who also made Central Park, and opened in 1867.",
-        "created_at": "2026-11-29T18:13:53.406Z",
-        "source": "https://bsky.app/profile/thinkdeeply.today/post/3n3ht2ry44c2t",
-        "mapped_location": "Prospect Park",
-        "precision_level": "address",
-        "location_text": "Prospect Park",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.986,
-          40.758
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:q6eqmuw6vakdjtjxd2utpdbg/app.bsky.feed.post/3n3ht2yx6cc2v",
-        "handle": "reraroy28.bsky.social",
-        "text": "A seventy four foot Norway Spruce from Massachusetts has arrived at Rockefeller Center. The twelve ton holiday tree is now being decorated with thousands of lights in New York City. #RockefellerTree #NYC",
-        "created_at": "2026-11-29T18:14:00.635Z",
-        "source": "https://bsky.app/profile/reraroy28.bsky.social/post/3n3ht2yx6cc2v",
-        "mapped_location": "Rockefeller Center",
-        "precision_level": "address",
-        "location_text": "Rockefeller Center",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.012,
-          40.707
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:gchmzqms7ibr2fkpzggmufoe/app.bsky.feed.post/3n3ht5j7u2f2d",
-        "handle": "dailykos.com",
-        "text": "Melania’s new project is an invite-only club for female executives, launched at the New York Stock Exchange. \n\nwww.dailykos.com/stories/2026...",
-        "created_at": "2026-11-29T18:15:24.055Z",
-        "source": "https://bsky.app/profile/dailykos.com/post/3n3ht5j7u2f2d",
-        "mapped_location": "the New York Stock Exchange",
-        "precision_level": "address",
-        "location_text": "the New York Stock Exchange",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0060152,
-          40.7127281
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:kq7mcdcobw6fv42auxzkavda/app.bsky.feed.post/3n3ihpo4elk2p",
-        "handle": "austinabsmanmiller.bsky.social",
-        "text": "If I were a millionaire (cmon book royalties) I would live there. I did a show that rehearsed in NY for 3 weeks. I stayed on a buddy’s couch in Hell’s Kitchen in a room where I could touch each wall at once. That was enough New York for me.",
-        "created_at": "2026-11-30T00:23:28.829Z",
-        "source": "https://bsky.app/profile/austinabsmanmiller.bsky.social/post/3n3ihpo4elk2p",
-        "mapped_location": "New York, United States",
-        "precision_level": "state",
-        "location_text": "NY",
-        "confidence": 0.43,
-        "address_type": "administrative",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0083944,
-          40.7051445
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ldjixk3mzgabe5khjjcpdcep/app.bsky.feed.post/3n3ihps7yis2t",
-        "handle": "fdrtoday.bsky.social",
-        "text": "The Day The Lights Turned On\nNYT\nSeptember 4, 1882\n\nThe Pearl Street power station opens for business\n\nWhen Thomas Edison first lit up the Financial District, it opened up the night and birthed the modern technological age\n\nbit.ly/4jgtgA9",
-        "created_at": "2026-11-30T00:23:33.144Z",
-        "source": "https://bsky.app/profile/fdrtoday.bsky.social/post/3n3ihps7yis2t",
-        "mapped_location": "Pearl Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10038, United States",
-        "precision_level": "unclassified",
-        "location_text": "Pearl Street",
-        "confidence": 0.64,
-        "address_type": "residential",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0060152,
-          40.7127281
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:xwnyl24ey7bojywypjpkopy5/app.bsky.feed.post/3n3iht3e2vc26",
-        "handle": "puppyraccoon.bsky.social",
-        "text": "I want to go to PARTIES in Philly! I look at NYC's gay scene and I'm so jealous. Club Philly is amazing but that's only one and I overheat so easy 🥵 Am I just missing the invite? I promise I'm a cool chill normal dog!!",
-        "created_at": "2026-11-30T00:25:23.361Z",
-        "source": "https://bsky.app/profile/puppyraccoon.bsky.social/post/3n3iht3e2vc26",
-        "mapped_location": "New York, United States",
-        "precision_level": "state",
-        "location_text": "NYC",
-        "confidence": 0.43,
-        "address_type": "administrative",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.1
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -278,6 +78,56 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:av2qrfhmnpnlfk3svqk6jdmo/app.bsky.feed.post/3n3odykn2g72h",
+        "handle": "techpedo.bsky.social",
+        "text": "Britney Spears shares sweet moment with son at NYC hot spot, Gwyneth Paltrow grabs posh dinner and more sightings\n\nA-listers were on the New York City restaurant scene last week. Britney Spears shared a touching moment with her son, Sean Preston, as they grabbed dinner at downtown hot spot…",
+        "created_at": "2026-12-02T08:32:50Z",
+        "source": "https://bsky.app/profile/techpedo.bsky.social/post/3n3odykn2g72h",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "NYC",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.997,
+          40.706
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:r7e5k2wav3k2i5ygzlwgvz63/app.bsky.feed.post/3n3oe4upltk2i",
+        "handle": "enahchine.bsky.social",
+        "text": "He also said that Putin was showing restraint by not nuking Ukraine. Yet, Jeffries had a secret meeting with Kushner to discuss “affordability “.  If you believe that, I can get you a good deal on the Brooklyn Bridge.",
+        "created_at": "2026-12-02T08:35:15.423Z",
+        "source": "https://bsky.app/profile/enahchine.bsky.social/post/3n3oe4upltk2i",
+        "mapped_location": "the Brooklyn Bridge",
+        "precision_level": "address",
+        "location_text": "the Brooklyn Bridge",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
       }
     }
   ]

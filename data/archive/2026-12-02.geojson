@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "generated_at": "2026-12-02T08:39:29.894941Z",
+    "total_pins": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:av2qrfhmnpnlfk3svqk6jdmo/app.bsky.feed.post/3n3odykn2g72h",
+        "handle": "techpedo.bsky.social",
+        "text": "Britney Spears shares sweet moment with son at NYC hot spot, Gwyneth Paltrow grabs posh dinner and more sightings\n\nA-listers were on the New York City restaurant scene last week. Britney Spears shared a touching moment with her son, Sean Preston, as they grabbed dinner at downtown hot spot…",
+        "created_at": "2026-12-02T08:32:50Z",
+        "source": "https://bsky.app/profile/techpedo.bsky.social/post/3n3odykn2g72h",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "NYC",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.997,
+          40.706
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:r7e5k2wav3k2i5ygzlwgvz63/app.bsky.feed.post/3n3oe4upltk2i",
+        "handle": "enahchine.bsky.social",
+        "text": "He also said that Putin was showing restraint by not nuking Ukraine. Yet, Jeffries had a secret meeting with Kushner to discuss “affordability “.  If you believe that, I can get you a good deal on the Brooklyn Bridge.",
+        "created_at": "2026-12-02T08:35:15.423Z",
+        "source": "https://bsky.app/profile/enahchine.bsky.social/post/3n3oe4upltk2i",
+        "mapped_location": "the Brooklyn Bridge",
+        "precision_level": "address",
+        "location_text": "the Brooklyn Bridge",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    }
+  ]
+}

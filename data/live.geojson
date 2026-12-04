@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-04T16:24:59.676494Z",
-    "total_pins": 7
+    "generated_at": "2026-12-04T23:33:52.035196Z",
+    "total_pins": 12
   },
   "features": [
     {
@@ -180,6 +180,131 @@
         "borough_conflict": false,
         "specificity_score": 0.9,
         "other_locations": "Clark"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qdhob5rbco7mmrn5cpjxnyht/app.bsky.feed.post/3n3uwwyufl222",
+        "handle": "theurbanmusicscene.bsky.social",
+        "text": "NEXT WEEK:\n\nThe 'Peace Starts With Me' Christmas Concert in Brooklyn, NY | Dec. 11th, 2026 (Free Admission!)\n\nGet Details!\n\nconcerts.theurbanmusicscene.com/2026/11/peac...",
+        "created_at": "2026-12-04T23:27:57.956Z",
+        "source": "https://bsky.app/profile/theurbanmusicscene.bsky.social/post/3n3uwwyufl222",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "NY",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.874,
+          40.777
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qnf6sx5bygfh6b2mwgt4szbs/app.bsky.feed.post/3n3ux3u7p2q2r",
+        "handle": "randoplane.bsky.social",
+        "text": "A Boeing 737-7H4, operated by Southwest Airlines, at New York La Guardia Airport (USA), on Saturday, November 17, 2018.\n\nPhoto by Wenjie Zheng on JetPhotos:\nhttps://www.jetphotos.com/photo/9826041.",
+        "created_at": "2026-12-04T23:30:40.764Z",
+        "source": "https://bsky.app/profile/randoplane.bsky.social/post/3n3ux3u7p2q2r",
+        "mapped_location": "New York La Guardia Airport",
+        "precision_level": "address",
+        "location_text": "New York La Guardia Airport",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8283132,
+          40.7135078
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:aew4xwmvgrreh5df3goutvwo/app.bsky.feed.post/3n3ux47lbfc2n",
+        "handle": "genericuser1234567.bsky.social",
+        "text": "Eh, he lives in Queens and most foreign actors don't want the blowback of assassinating a shitposter in NYC.\n\nA domestic interest could take that risk, but have you seen our domestic assassin talent pool? The best we could manage were Mangione, Robinson, and Crooks\n\nThey'll just wait it out",
+        "created_at": "2026-12-04T23:30:52.786Z",
+        "source": "https://bsky.app/profile/genericuser1234567.bsky.social/post/3n3ux47lbfc2n",
+        "mapped_location": "Queens, Queens County, New York, United States",
+        "precision_level": "state",
+        "location_text": "Queens",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.713
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:j4pote4sbyfxkfpkqxvzex3c/app.bsky.feed.post/3n3uxa4obup22",
+        "handle": "mlbnews24.bsky.social",
+        "text": "Every Mets era in team history\n\nNEW YORK -- Cycles will always be notable for their rarity -- a league average of two or three a year. Thus, the circuits carry with them some memorable stories. Mets history is no different. From the franchise's earliest seasons to the modern day, the 11 Mets…",
+        "created_at": "2026-12-04T23:33:03Z",
+        "source": "https://bsky.app/profile/mlbnews24.bsky.social/post/3n3uxa4obup22",
+        "mapped_location": "team history\n\nNEW YORK",
+        "precision_level": "address",
+        "location_text": "team history\n\nNEW YORK",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.713
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qxrhgcgmnop4asknxgz7nwbr/app.bsky.feed.post/3n3uxa6er3s2z",
+        "handle": "mlbmania.bsky.social",
+        "text": "Every Mets era in team history\n\nNEW YORK -- Cycles will always be notable for their rarity -- a league average of two or three a year. Thus, the circuits carry with them some memorable stories. Mets history is no different. From the franchise's earliest seasons to the modern day, the 11 Mets…",
+        "created_at": "2026-12-04T23:33:05Z",
+        "source": "https://bsky.app/profile/mlbmania.bsky.social/post/3n3uxa6er3s2z",
+        "mapped_location": "team history\n\nNEW YORK",
+        "precision_level": "address",
+        "location_text": "team history\n\nNEW YORK",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
       }
     }
   ]

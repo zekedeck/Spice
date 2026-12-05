@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-05T04:46:28.268150Z",
-    "total_pins": 14
+    "generated_at": "2026-12-05T13:54:47.499082Z",
+    "total_pins": 15
   },
   "features": [
     {
@@ -355,6 +355,31 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:fmkfooioznmrv4cltm44xjyu/app.bsky.feed.post/3n3wheg4vfc2a",
+        "handle": "10millionhardbacks.bsky.social",
+        "text": "Same, I went in with a Chelsea fan but they were attacking our buses on the way out.",
+        "created_at": "2026-12-05T13:54:27.681Z",
+        "source": "https://bsky.app/profile/10millionhardbacks.bsky.social/post/3n3wheg4vfc2a",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
       }
     }
   ]

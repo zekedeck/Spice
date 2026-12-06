@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-06T02:56:19.231474Z",
-    "total_pins": 17
+    "generated_at": "2026-12-06T11:35:28.520856Z",
+    "total_pins": 24
   },
   "features": [
     {
@@ -430,6 +430,181 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:uypucti3laehjouuvvc7jccl/app.bsky.feed.post/3n3ypxjrlqj2v",
+        "handle": "nextstamina.com",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_next_next_share",
+        "created_at": "2026-12-06T11:33:37.984Z",
+        "source": "https://bsky.app/profile/nextstamina.com/post/3n3ypxjrlqj2v",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:bfggb2knuaytsofzqofi4ocd/app.bsky.feed.post/3n3ypxjthbd2d",
+        "handle": "readgrid.bsky.social",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_read_next_share",
+        "created_at": "2026-12-06T11:33:37.986Z",
+        "source": "https://bsky.app/profile/readgrid.bsky.social/post/3n3ypxjthbd2d",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:tl4p5gf6advrvxq6a6om5r4b/app.bsky.feed.post/3n3ypxjttpx2z",
+        "handle": "news-wire.bsky.social",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_news_next_share",
+        "created_at": "2026-12-06T11:33:37.986Z",
+        "source": "https://bsky.app/profile/news-wire.bsky.social/post/3n3ypxjttpx2z",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:wnu3lvuhog6g6fstonrbtfbp/app.bsky.feed.post/3n3ypxjsq3c2s",
+        "handle": "kitepost.bsky.social",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_kite_next_share",
+        "created_at": "2026-12-06T11:33:37.987Z",
+        "source": "https://bsky.app/profile/kitepost.bsky.social/post/3n3ypxjsq3c2s",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:rcfreqw3ty6rqh2tuyuva4nr/app.bsky.feed.post/3n3ypxjszjg2o",
+        "handle": "truebeat.bsky.social",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_true_next_share",
+        "created_at": "2026-12-06T11:33:37.988Z",
+        "source": "https://bsky.app/profile/truebeat.bsky.social/post/3n3ypxjszjg2o",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0015283,
+          40.7464906
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:ts6g6eqrk5mag6dqujvhsir3/app.bsky.feed.post/3n3ypxjue262z",
+        "handle": "vexbrief.bsky.social",
+        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_vex_next_share",
+        "created_at": "2026-12-06T11:33:37.989Z",
+        "source": "https://bsky.app/profile/vexbrief.bsky.social/post/3n3ypxjue262z",
+        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
+        "precision_level": "city",
+        "location_text": "Chelsea",
+        "confidence": 0.85,
+        "address_type": "neighbourhood",
+        "provenance": "llm_accept",
+        "borough_conflict": false,
+        "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:la35ng7il3l2cw3eth2xhrp6/app.bsky.feed.post/3n3ypzm72uk2s",
+        "handle": "twitterkwitter.bsky.social",
+        "text": "Can we get this on the Times Square Jumbotron? The National needs to see this 120 feet high…",
+        "created_at": "2026-12-06T11:34:48.114Z",
+        "source": "https://bsky.app/profile/twitterkwitter.bsky.social/post/3n3ypzm72uk2s",
+        "mapped_location": "the Times Square Jumbotron",
+        "precision_level": "address",
+        "location_text": "the Times Square Jumbotron",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
       }
     }
   ]

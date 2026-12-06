@@ -1,187 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-06T11:35:28.520856Z",
-    "total_pins": 24
+    "generated_at": "2026-12-06T19:36:17.286664Z",
+    "total_pins": 25
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:nbofrx7qhjjldhv4ynmmihsd/app.bsky.feed.post/3n3u6wsnj3s2l",
-        "handle": "austinbuchanan.bsky.social",
-        "text": "You have Alonso at Chelsea! And Sonia! That’s fun right?",
-        "created_at": "2026-12-04T16:18:21.650Z",
-        "source": "https://bsky.app/profile/austinbuchanan.bsky.social/post/3n3u6wsnj3s2l",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.992,
-          40.693
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:krgb6iojap4cjtyc3rk3tqee/app.bsky.feed.post/3n3u6xcmgyd2j",
-        "handle": "rommy.nyc",
-        "text": "Palantir Parties at Pioneer Works | Hellgate NYC #tech #business #politics #currentevents\n\nhttps://hellgatenyc.com/palantir-parties-at-pioneer-works/",
-        "created_at": "2026-12-04T16:18:38.312Z",
-        "source": "https://bsky.app/profile/rommy.nyc/post/3n3u6xcmgyd2j",
-        "mapped_location": "Pioneer Works",
-        "precision_level": "address",
-        "location_text": "Pioneer Works",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.997,
-          40.706
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ndjdmq6yfdkm7psa7ncumn5k/app.bsky.feed.post/3n3u75beoarn2",
-        "handle": "mtaupdates.stefanbohacek.online.ap.brid.gy",
-        "text": "Downtown N, Q, R trains are running via the from Canal St to DeKalb Av while we investigate what caused a train's brakes to activate on the Manhattan Bridge.\n\nFor latest updates, visit new.mta.info/agency/new-y… and mta.info. #nyc #mta #subway",
-        "created_at": "2026-12-04T16:21:55.000Z",
-        "source": "https://bsky.app/profile/mtaupdates.stefanbohacek.online.ap.brid.gy/post/3n3u75beoarn2",
-        "mapped_location": "the Manhattan Bridge",
-        "precision_level": "address",
-        "location_text": "the Manhattan Bridge",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.904,
-          40.748
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wqc6nvmwlo7gh6zakaukxsdj/app.bsky.feed.post/3n3u76vd6nz2z",
-        "handle": "stopicenet.bsky.social",
-        "text": "SIGHTING - Roosevelt Ave and Junction Blvd Queens NY 11368 corona - ICE violently body slammed a woman to the ground and kidnapped her in Jackson Heights. 2 people kidnapped near 95th st / Junction Bl MORE INFO:  https://www.stopice.net?alert=1796401173629",
-        "created_at": "2026-12-04T16:23:05Z",
-        "source": "https://bsky.app/profile/stopicenet.bsky.social/post/3n3u76vd6nz2z",
-        "mapped_location": "Jackson Heights",
-        "precision_level": "address",
-        "location_text": "Jackson Heights",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.972,
-          40.678
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:kwpwlcne35gzp42iccjg5efp/app.bsky.feed.post/3n3u7advuyc25",
-        "handle": "benwilgus.bsky.social",
-        "text": "11AM - 7PM! \n\nNYC Resistor\n87 3rd Avenue\n4th Floor\nBrooklyn NY 11217\n\nSaturday, December 5th\nPaper Day!\n\nSunday, December 6th\nCrafts Day!\n\nADMISSION IS FREE!\nAll are welcome!",
-        "created_at": "2026-12-04T16:23:41.741Z",
-        "source": "https://bsky.app/profile/benwilgus.bsky.social/post/3n3u7advuyc25",
-        "mapped_location": "87 3rd Avenue\n4th Floor\nBrooklyn NY",
-        "precision_level": "address",
-        "location_text": "87 3rd Avenue\n4th Floor\nBrooklyn NY",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.9930222,
-          40.6974653
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:haq4hnhjn34q4lgqrzhzwyc6/app.bsky.feed.post/3n3u7akgoms22",
-        "handle": "luxalptraum.com",
-        "text": "I had this whole plan to take the C here from my mom’s only to discover that the A/C was totally fucked so I took a car to the 2/3 at Clark, magically arrived just as the train doors were opening, and ran from Times Square to 40th and 10th and got here exactly on time. Basically my nightmare!",
-        "created_at": "2026-12-04T16:23:48.583Z",
-        "source": "https://bsky.app/profile/luxalptraum.com/post/3n3u7akgoms22",
-        "mapped_location": "Clark Street, Brooklyn Heights, Brooklyn, Kings County, New York, 11242, United States",
-        "precision_level": "unclassified",
-        "location_text": "Clark",
-        "confidence": 0.595,
-        "address_type": "station",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.15,
-        "other_locations": "Times Square"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.986,
-          40.758
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:haq4hnhjn34q4lgqrzhzwyc6/app.bsky.feed.post/3n3u7akgoms22",
-        "handle": "luxalptraum.com",
-        "text": "I had this whole plan to take the C here from my mom’s only to discover that the A/C was totally fucked so I took a car to the 2/3 at Clark, magically arrived just as the train doors were opening, and ran from Times Square to 40th and 10th and got here exactly on time. Basically my nightmare!",
-        "created_at": "2026-12-04T16:23:48.583Z",
-        "source": "https://bsky.app/profile/luxalptraum.com/post/3n3u7akgoms22",
-        "mapped_location": "Times Square",
-        "precision_level": "address",
-        "location_text": "Times Square",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9,
-        "other_locations": "Clark"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -605,6 +428,210 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:nz6zfriruhjp34fz3g4qzcr7/app.bsky.feed.post/3n3zkjwpxs22v",
+        "handle": "weirdbristol.bsky.social",
+        "text": "This building in Clifton used to be home to the Troubadour Club - a folk music venue which operated here from 1966-1971. The club was the first address known to use (and popularise) the term “Clifton Village” - which it used in homage to New York’s Greenwich Village.",
+        "created_at": "2026-12-06T19:29:13.300Z",
+        "source": "https://bsky.app/profile/weirdbristol.bsky.social/post/3n3zkjwpxs22v",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "New York’s",
+        "confidence": 0.49,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "New York’s Greenwich Village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.003,
+          40.734
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:nz6zfriruhjp34fz3g4qzcr7/app.bsky.feed.post/3n3zkjwpxs22v",
+        "handle": "weirdbristol.bsky.social",
+        "text": "This building in Clifton used to be home to the Troubadour Club - a folk music venue which operated here from 1966-1971. The club was the first address known to use (and popularise) the term “Clifton Village” - which it used in homage to New York’s Greenwich Village.",
+        "created_at": "2026-12-06T19:29:13.300Z",
+        "source": "https://bsky.app/profile/weirdbristol.bsky.social/post/3n3zkjwpxs22v",
+        "mapped_location": "New York’s Greenwich Village",
+        "precision_level": "address",
+        "location_text": "New York’s Greenwich Village",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "New York’s"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945,
+          40.651
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:vi53pbqfkjflc2bn2nushkhj/app.bsky.feed.post/3n3zkkxfbyc25",
+        "handle": "newyorktopnews.bsky.social",
+        "text": "A #manhunt is underway after surveillance footage showed a man suddenly punching a 1-year-old girl at #Brooklyn’s Kings Plaza mall without provocation, knocking her to the ground. The #toddler suffered head and lip injuries and was hospitalized.\n\n#NewYork #NYC\n\nwww.theguardian.com/us-news/2026...",
+        "created_at": "2026-12-06T19:29:47.564Z",
+        "source": "https://bsky.app/profile/newyorktopnews.bsky.social/post/3n3zkkxfbyc25",
+        "mapped_location": "Kings Plaza",
+        "precision_level": "address",
+        "location_text": "Kings Plaza",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.992,
+          40.709
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:y5ag7dzksi2evwyuhwpzzhai/app.bsky.feed.post/3n3zklsg4s22d",
+        "handle": "jjlhawk.bsky.social",
+        "text": "Grand Street\nNew York City \n\n#nycphotographer \n#nycphotography \n#newyorkcityphotography\n#nycstreetphotagraphy \n\n#streetphotography #urbanphotography #streetscene #cityscape #streetphoto #street #urbangaze #streetsnap \n#nyc\n\n#photography \n#photographyisart\n#photooftheday",
+        "created_at": "2026-12-06T19:30:15.886Z",
+        "source": "https://bsky.app/profile/jjlhawk.bsky.social/post/3n3zklsg4s22d",
+        "mapped_location": "Grand Street",
+        "precision_level": "address",
+        "location_text": "Grand Street",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.075,
+          40.814
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:hsqmfwk3ly7wn2pa6ec7rcpn/app.bsky.feed.post/3n3zkmzwjgy2f",
+        "handle": "nycsportswire.com",
+        "text": "Latest #Jets headlines\n\n- NFL players can rejoice after latest MetLife Stadium turf report (The Jet Press)\n- Why Geno Smith's production through 12 games is in line with only ... Tom Bra... (ESPN)\n\nnycsportswire.com/jets-news/\n\n#NYCSports",
+        "created_at": "2026-12-06T19:30:57.278Z",
+        "source": "https://bsky.app/profile/nycsportswire.com/post/3n3zkmzwjgy2f",
+        "mapped_location": "MetLife Stadium",
+        "precision_level": "address",
+        "location_text": "MetLife Stadium",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.957,
+          40.675
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xe23hvx4s6mhbychis27mjpd/app.bsky.feed.post/3n3zkph6vws26",
+        "handle": "kmjeezy.bsky.social",
+        "text": "There is a lesbian bar in Park Slope BK that asked the lesbians to buy drinks if they’re going to be in the bar all night and the white lesbians are accusing them of homophobia and, checks notes, “predatory capitalism.” …. And this is why I stay out of BK and why we cant have anything.",
+        "created_at": "2026-12-06T19:32:18.352Z",
+        "source": "https://bsky.app/profile/kmjeezy.bsky.social/post/3n3zkph6vws26",
+        "mapped_location": "Park Slope",
+        "precision_level": "address",
+        "location_text": "Park Slope",
+        "confidence": 0.5,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.5,
+        "other_locations": "Park Slope BK"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.969,
+          40.669
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xe23hvx4s6mhbychis27mjpd/app.bsky.feed.post/3n3zkph6vws26",
+        "handle": "kmjeezy.bsky.social",
+        "text": "There is a lesbian bar in Park Slope BK that asked the lesbians to buy drinks if they’re going to be in the bar all night and the white lesbians are accusing them of homophobia and, checks notes, “predatory capitalism.” …. And this is why I stay out of BK and why we cant have anything.",
+        "created_at": "2026-12-06T19:32:18.352Z",
+        "source": "https://bsky.app/profile/kmjeezy.bsky.social/post/3n3zkph6vws26",
+        "mapped_location": "Park Slope BK",
+        "precision_level": "address",
+        "location_text": "Park Slope BK",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3,
+        "other_locations": "Park Slope"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.944,
+          40.65
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:bhci7om25qb6ae63dgccrbyw/app.bsky.feed.post/3n3zks75sjq2b",
+        "handle": "grimaldi.tv",
+        "text": "A manhunt is underway for a man accused of smacking a 1-year-old girl at the Kings Plaza Shopping Center in Brooklyn, an incident caught on security footage Saturday. https://www.tmz.com/2026/12/06/man-accused-of-hitting-baby-at-brooklyn-mall",
+        "created_at": "2026-12-06T19:33:46.845630+00:00",
+        "source": "https://bsky.app/profile/grimaldi.tv/post/3n3zks75sjq2b",
+        "mapped_location": "the Kings Plaza Shopping Center",
+        "precision_level": "address",
+        "location_text": "the Kings Plaza Shopping Center",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
       }
     }
   ]

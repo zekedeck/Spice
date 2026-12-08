@@ -1,8 +1,134 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-07T10:32:33.425847Z",
-    "total_pins": 0
+    "generated_at": "2026-12-08T00:05:17.803882Z",
+    "total_pins": 5
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.713
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:hw2lt2srtve7sapqvcnvkw6c/app.bsky.feed.post/3n44k55mlv726",
+        "handle": "newsquoted.bsky.social",
+        "text": "“The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME!”\n— Donald Trump, President",
+        "created_at": "2026-12-08T00:00:01.565Z",
+        "source": "https://bsky.app/profile/newsquoted.bsky.social/post/3n44k55mlv726",
+        "mapped_location": "Great Metropolis",
+        "precision_level": "address",
+        "location_text": "Great Metropolis",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.969,
+          40.66
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:wme7jrnbtbfzsurmutdxpmnw/app.bsky.feed.post/3n44k6f7vxa2m",
+        "handle": "howardweiss.bsky.social",
+        "text": "🗞️ New on NYC In Focus: NYC Right Now, 6:59 PM: Developing: Stabbing / knife in Prospect Lefferts Gardens, Brooklyn + 2 More\n\nNYPD radio reported a stabbing at Prospect Park station (B Q S) in Prospect…\n\nRead the full story → https://nycinfocus.com/2026/12/07/nyc-right-now-dec-7-2026-6-59-pm/",
+        "created_at": "2026-12-08T00:00:44Z",
+        "source": "https://bsky.app/profile/howardweiss.bsky.social/post/3n44k6f7vxa2m",
+        "mapped_location": "Prospect Park",
+        "precision_level": "address",
+        "location_text": "Prospect Park",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:hjnftvy2bqhs7ffh7nwii737/app.bsky.feed.post/3n44kalxvss25",
+        "handle": "beefeaterfella.bsky.social",
+        "text": "Reported on social media - unverified.\n\nA billboard advertising a direct line to Putin was displayed in Times Square. \n\nI wouldn’t be terribly surprised..",
+        "created_at": "2026-12-08T00:01:59.263Z",
+        "source": "https://bsky.app/profile/beefeaterfella.bsky.social/post/3n44kalxvss25",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.894,
+          40.861
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:53raqohlnalk6b4dreoqkovt/app.bsky.feed.post/3n44kao6qbg2z",
+        "handle": "jimmanzon.bsky.social",
+        "text": "VIDEO: A Bronx father of two, 37, was stabbed twice in a subway seat row before staggering up the station stairs to his death. He died after the Friday D train dispute at Fordham Road, and police are still searching for the suspect.",
+        "created_at": "2026-12-08T00:02:01.396Z",
+        "source": "https://bsky.app/profile/jimmanzon.bsky.social/post/3n44kao6qbg2z",
+        "mapped_location": "Fordham Road",
+        "precision_level": "address",
+        "location_text": "Fordham Road",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:hjnftvy2bqhs7ffh7nwii737/app.bsky.feed.post/3n44kbutbqs25",
+        "handle": "beefeaterfella.bsky.social",
+        "text": "Peskov stated that the Kremlin is not involved in the advertising of Putin's hotline on Times Square, but he said that it is \"cool.\"\n\nWill Americans hold the advertisers and billboard owners to account?\n\nAlmost certainly not.",
+        "created_at": "2026-12-08T00:02:42.104Z",
+        "source": "https://bsky.app/profile/beefeaterfella.bsky.social/post/3n44kbutbqs25",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    }
+  ]
 }

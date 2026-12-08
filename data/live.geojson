@@ -1,389 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-08T10:46:50.182312Z",
-    "total_pins": 24
+    "generated_at": "2026-12-08T22:13:31.278625Z",
+    "total_pins": 13
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:uypucti3laehjouuvvc7jccl/app.bsky.feed.post/3n3ypxjrlqj2v",
-        "handle": "nextstamina.com",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_next_next_share",
-        "created_at": "2026-12-06T11:33:37.984Z",
-        "source": "https://bsky.app/profile/nextstamina.com/post/3n3ypxjrlqj2v",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:bfggb2knuaytsofzqofi4ocd/app.bsky.feed.post/3n3ypxjthbd2d",
-        "handle": "readgrid.bsky.social",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_read_next_share",
-        "created_at": "2026-12-06T11:33:37.986Z",
-        "source": "https://bsky.app/profile/readgrid.bsky.social/post/3n3ypxjthbd2d",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:tl4p5gf6advrvxq6a6om5r4b/app.bsky.feed.post/3n3ypxjttpx2z",
-        "handle": "news-wire.bsky.social",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_news_next_share",
-        "created_at": "2026-12-06T11:33:37.986Z",
-        "source": "https://bsky.app/profile/news-wire.bsky.social/post/3n3ypxjttpx2z",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wnu3lvuhog6g6fstonrbtfbp/app.bsky.feed.post/3n3ypxjsq3c2s",
-        "handle": "kitepost.bsky.social",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_kite_next_share",
-        "created_at": "2026-12-06T11:33:37.987Z",
-        "source": "https://bsky.app/profile/kitepost.bsky.social/post/3n3ypxjsq3c2s",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:rcfreqw3ty6rqh2tuyuva4nr/app.bsky.feed.post/3n3ypxjszjg2o",
-        "handle": "truebeat.bsky.social",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_true_next_share",
-        "created_at": "2026-12-06T11:33:37.988Z",
-        "source": "https://bsky.app/profile/truebeat.bsky.social/post/3n3ypxjszjg2o",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0015283,
-          40.7464906
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ts6g6eqrk5mag6dqujvhsir3/app.bsky.feed.post/3n3ypxjue262z",
-        "handle": "vexbrief.bsky.social",
-        "text": "Liverpool manager Andoni Iraola criticized Bradley Barcola following the winger's red card during a 3-0 loss at Chelsea…\n\nhttps://www.nextstamina.com/2026/12/06/liverpool-manager-iraola-criticizes-bradley-barcola-after-red-card/?utm_source=bluesky&utm_medium=social&utm_campaign=b_vex_next_share",
-        "created_at": "2026-12-06T11:33:37.989Z",
-        "source": "https://bsky.app/profile/vexbrief.bsky.social/post/3n3ypxjue262z",
-        "mapped_location": "Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York, United States",
-        "precision_level": "city",
-        "location_text": "Chelsea",
-        "confidence": 0.85,
-        "address_type": "neighbourhood",
-        "provenance": "llm_accept",
-        "borough_conflict": false,
-        "specificity_score": 0.5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.986,
-          40.758
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:la35ng7il3l2cw3eth2xhrp6/app.bsky.feed.post/3n3ypzm72uk2s",
-        "handle": "twitterkwitter.bsky.social",
-        "text": "Can we get this on the Times Square Jumbotron? The National needs to see this 120 feet high…",
-        "created_at": "2026-12-06T11:34:48.114Z",
-        "source": "https://bsky.app/profile/twitterkwitter.bsky.social/post/3n3ypzm72uk2s",
-        "mapped_location": "the Times Square Jumbotron",
-        "precision_level": "address",
-        "location_text": "the Times Square Jumbotron",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.0060152,
-          40.7127281
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:nz6zfriruhjp34fz3g4qzcr7/app.bsky.feed.post/3n3zkjwpxs22v",
-        "handle": "weirdbristol.bsky.social",
-        "text": "This building in Clifton used to be home to the Troubadour Club - a folk music venue which operated here from 1966-1971. The club was the first address known to use (and popularise) the term “Clifton Village” - which it used in homage to New York’s Greenwich Village.",
-        "created_at": "2026-12-06T19:29:13.300Z",
-        "source": "https://bsky.app/profile/weirdbristol.bsky.social/post/3n3zkjwpxs22v",
-        "mapped_location": "New York, United States",
-        "precision_level": "state",
-        "location_text": "New York’s",
-        "confidence": 0.49,
-        "address_type": "administrative",
-        "provenance": "llm_query",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "New York’s Greenwich Village"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.003,
-          40.734
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:nz6zfriruhjp34fz3g4qzcr7/app.bsky.feed.post/3n3zkjwpxs22v",
-        "handle": "weirdbristol.bsky.social",
-        "text": "This building in Clifton used to be home to the Troubadour Club - a folk music venue which operated here from 1966-1971. The club was the first address known to use (and popularise) the term “Clifton Village” - which it used in homage to New York’s Greenwich Village.",
-        "created_at": "2026-12-06T19:29:13.300Z",
-        "source": "https://bsky.app/profile/weirdbristol.bsky.social/post/3n3zkjwpxs22v",
-        "mapped_location": "New York’s Greenwich Village",
-        "precision_level": "address",
-        "location_text": "New York’s Greenwich Village",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "New York’s"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.945,
-          40.651
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:vi53pbqfkjflc2bn2nushkhj/app.bsky.feed.post/3n3zkkxfbyc25",
-        "handle": "newyorktopnews.bsky.social",
-        "text": "A #manhunt is underway after surveillance footage showed a man suddenly punching a 1-year-old girl at #Brooklyn’s Kings Plaza mall without provocation, knocking her to the ground. The #toddler suffered head and lip injuries and was hospitalized.\n\n#NewYork #NYC\n\nwww.theguardian.com/us-news/2026...",
-        "created_at": "2026-12-06T19:29:47.564Z",
-        "source": "https://bsky.app/profile/newyorktopnews.bsky.social/post/3n3zkkxfbyc25",
-        "mapped_location": "Kings Plaza",
-        "precision_level": "address",
-        "location_text": "Kings Plaza",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.992,
-          40.709
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:y5ag7dzksi2evwyuhwpzzhai/app.bsky.feed.post/3n3zklsg4s22d",
-        "handle": "jjlhawk.bsky.social",
-        "text": "Grand Street\nNew York City \n\n#nycphotographer \n#nycphotography \n#newyorkcityphotography\n#nycstreetphotagraphy \n\n#streetphotography #urbanphotography #streetscene #cityscape #streetphoto #street #urbangaze #streetsnap \n#nyc\n\n#photography \n#photographyisart\n#photooftheday",
-        "created_at": "2026-12-06T19:30:15.886Z",
-        "source": "https://bsky.app/profile/jjlhawk.bsky.social/post/3n3zklsg4s22d",
-        "mapped_location": "Grand Street",
-        "precision_level": "address",
-        "location_text": "Grand Street",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.075,
-          40.814
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:hsqmfwk3ly7wn2pa6ec7rcpn/app.bsky.feed.post/3n3zkmzwjgy2f",
-        "handle": "nycsportswire.com",
-        "text": "Latest #Jets headlines\n\n- NFL players can rejoice after latest MetLife Stadium turf report (The Jet Press)\n- Why Geno Smith's production through 12 games is in line with only ... Tom Bra... (ESPN)\n\nnycsportswire.com/jets-news/\n\n#NYCSports",
-        "created_at": "2026-12-06T19:30:57.278Z",
-        "source": "https://bsky.app/profile/nycsportswire.com/post/3n3zkmzwjgy2f",
-        "mapped_location": "MetLife Stadium",
-        "precision_level": "address",
-        "location_text": "MetLife Stadium",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.957,
-          40.675
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:xe23hvx4s6mhbychis27mjpd/app.bsky.feed.post/3n3zkph6vws26",
-        "handle": "kmjeezy.bsky.social",
-        "text": "There is a lesbian bar in Park Slope BK that asked the lesbians to buy drinks if they’re going to be in the bar all night and the white lesbians are accusing them of homophobia and, checks notes, “predatory capitalism.” …. And this is why I stay out of BK and why we cant have anything.",
-        "created_at": "2026-12-06T19:32:18.352Z",
-        "source": "https://bsky.app/profile/kmjeezy.bsky.social/post/3n3zkph6vws26",
-        "mapped_location": "Park Slope",
-        "precision_level": "address",
-        "location_text": "Park Slope",
-        "confidence": 0.5,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.5,
-        "other_locations": "Park Slope BK"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.969,
-          40.669
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:xe23hvx4s6mhbychis27mjpd/app.bsky.feed.post/3n3zkph6vws26",
-        "handle": "kmjeezy.bsky.social",
-        "text": "There is a lesbian bar in Park Slope BK that asked the lesbians to buy drinks if they’re going to be in the bar all night and the white lesbians are accusing them of homophobia and, checks notes, “predatory capitalism.” …. And this is why I stay out of BK and why we cant have anything.",
-        "created_at": "2026-12-06T19:32:18.352Z",
-        "source": "https://bsky.app/profile/kmjeezy.bsky.social/post/3n3zkph6vws26",
-        "mapped_location": "Park Slope BK",
-        "precision_level": "address",
-        "location_text": "Park Slope BK",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "Park Slope"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.944,
-          40.65
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:bhci7om25qb6ae63dgccrbyw/app.bsky.feed.post/3n3zks75sjq2b",
-        "handle": "grimaldi.tv",
-        "text": "A manhunt is underway for a man accused of smacking a 1-year-old girl at the Kings Plaza Shopping Center in Brooklyn, an incident caught on security footage Saturday. https://www.tmz.com/2026/12/06/man-accused-of-hitting-baby-at-brooklyn-mall",
-        "created_at": "2026-12-06T19:33:46.845630+00:00",
-        "source": "https://bsky.app/profile/grimaldi.tv/post/3n3zks75sjq2b",
-        "mapped_location": "the Kings Plaza Shopping Center",
-        "precision_level": "address",
-        "location_text": "the Kings Plaza Shopping Center",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -607,6 +228,106 @@
         "confidence": 0.49,
         "address_type": "administrative",
         "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:dpwpritm3tmba7pyf4r6uqlf/app.bsky.feed.post/3n46udbzdsz2e",
+        "handle": "rusni-pizda.bsky.social",
+        "text": "The ad buy is the tell. Someone paid real money to put an ICC indictee over Times Square, and that clears only if the people running the building decided a war criminal is now a normal client. Impunity is a market, and New York just listed it.",
+        "created_at": "2026-12-08T22:07:46.268Z",
+        "source": "https://bsky.app/profile/rusni-pizda.bsky.social/post/3n46udbzdsz2e",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.968,
+          40.785
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:udnac33pmf2iwcblpeai5a5p/app.bsky.feed.post/3n46ufg6tsk2x",
+        "handle": "iwillnotbesilenced.bsky.social",
+        "text": "Some people leave this world but never truly stop being a part of it.\n\nOn 12/8/1980, New York lost John Lennon.\n\nToday, 46 years later, people from all over the world still gather at Strawberry Fields, in the heart of Central Park, to sing his songs and remember his message of love and peace.",
+        "created_at": "2026-12-08T22:08:57.867Z",
+        "source": "https://bsky.app/profile/iwillnotbesilenced.bsky.social/post/3n46ufg6tsk2x",
+        "mapped_location": "Central Park",
+        "precision_level": "address",
+        "location_text": "Central Park",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.944,
+          40.678
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qcd74cv2nwrtjetjktr2nirj/app.bsky.feed.post/3n46ugk57dc22",
+        "handle": "floridaboyisa10.bsky.social",
+        "text": "Mother of 15-year-old connected to the deadly subway attack on Chinese chef Liang lashes out at a Daily Mail photographer outside Brooklyn Family Court today.\n\nMary Ann Gay reportedly attempted to punch the photographer while shouting, “Don’t take my picture, motherf—–!”\n🫪🫪🫪🫪🫪🫪🫪🫪🫪",
+        "created_at": "2026-12-08T22:09:35.560Z",
+        "source": "https://bsky.app/profile/floridaboyisa10.bsky.social/post/3n46ugk57dc22",
+        "mapped_location": "Brooklyn Family Court",
+        "precision_level": "address",
+        "location_text": "Brooklyn Family Court",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.984,
+          40.764
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:77zoyd4t43ihpi2ug3iozgsn/app.bsky.feed.post/3n46ukbzxp22y",
+        "handle": "karensussex.bsky.social",
+        "text": "ChrisBaronSmith  @ChrisBaronSmit1\n\n“This man has dedicated his life to service, and I admire his vision for a better world.” - Neil Salsbury, Salsbury Wealth Management.\n\nArchewell Philanthropies held a private dinner at the prestigious CORE Club in Manhattan.\n\n#PrinceHarry",
+        "created_at": "2026-12-08T22:11:41.284Z",
+        "source": "https://bsky.app/profile/karensussex.bsky.social/post/3n46ukbzxp22y",
+        "mapped_location": "prestigious CORE Club",
+        "precision_level": "address",
+        "location_text": "prestigious CORE Club",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
       }

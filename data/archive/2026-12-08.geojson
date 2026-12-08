@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-08T10:46:50.226318Z",
-    "total_pins": 1
+    "generated_at": "2026-12-08T22:13:31.288539Z",
+    "total_pins": 5
   },
   "features": [
     {
@@ -26,6 +26,106 @@
         "confidence": 0.49,
         "address_type": "administrative",
         "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:dpwpritm3tmba7pyf4r6uqlf/app.bsky.feed.post/3n46udbzdsz2e",
+        "handle": "rusni-pizda.bsky.social",
+        "text": "The ad buy is the tell. Someone paid real money to put an ICC indictee over Times Square, and that clears only if the people running the building decided a war criminal is now a normal client. Impunity is a market, and New York just listed it.",
+        "created_at": "2026-12-08T22:07:46.268Z",
+        "source": "https://bsky.app/profile/rusni-pizda.bsky.social/post/3n46udbzdsz2e",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.968,
+          40.785
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:udnac33pmf2iwcblpeai5a5p/app.bsky.feed.post/3n46ufg6tsk2x",
+        "handle": "iwillnotbesilenced.bsky.social",
+        "text": "Some people leave this world but never truly stop being a part of it.\n\nOn 12/8/1980, New York lost John Lennon.\n\nToday, 46 years later, people from all over the world still gather at Strawberry Fields, in the heart of Central Park, to sing his songs and remember his message of love and peace.",
+        "created_at": "2026-12-08T22:08:57.867Z",
+        "source": "https://bsky.app/profile/iwillnotbesilenced.bsky.social/post/3n46ufg6tsk2x",
+        "mapped_location": "Central Park",
+        "precision_level": "address",
+        "location_text": "Central Park",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.944,
+          40.678
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qcd74cv2nwrtjetjktr2nirj/app.bsky.feed.post/3n46ugk57dc22",
+        "handle": "floridaboyisa10.bsky.social",
+        "text": "Mother of 15-year-old connected to the deadly subway attack on Chinese chef Liang lashes out at a Daily Mail photographer outside Brooklyn Family Court today.\n\nMary Ann Gay reportedly attempted to punch the photographer while shouting, “Don’t take my picture, motherf—–!”\n🫪🫪🫪🫪🫪🫪🫪🫪🫪",
+        "created_at": "2026-12-08T22:09:35.560Z",
+        "source": "https://bsky.app/profile/floridaboyisa10.bsky.social/post/3n46ugk57dc22",
+        "mapped_location": "Brooklyn Family Court",
+        "precision_level": "address",
+        "location_text": "Brooklyn Family Court",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.984,
+          40.764
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:77zoyd4t43ihpi2ug3iozgsn/app.bsky.feed.post/3n46ukbzxp22y",
+        "handle": "karensussex.bsky.social",
+        "text": "ChrisBaronSmith  @ChrisBaronSmit1\n\n“This man has dedicated his life to service, and I admire his vision for a better world.” - Neil Salsbury, Salsbury Wealth Management.\n\nArchewell Philanthropies held a private dinner at the prestigious CORE Club in Manhattan.\n\n#PrinceHarry",
+        "created_at": "2026-12-08T22:11:41.284Z",
+        "source": "https://bsky.app/profile/karensussex.bsky.social/post/3n46ukbzxp22y",
+        "mapped_location": "prestigious CORE Club",
+        "precision_level": "address",
+        "location_text": "prestigious CORE Club",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
       }

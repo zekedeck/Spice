@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-08T00:05:17.802618Z",
-    "total_pins": 23
+    "generated_at": "2026-12-08T10:46:50.182312Z",
+    "total_pins": 24
   },
   "features": [
     {
@@ -584,6 +584,31 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060152,
+          40.7127281
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:6bfyst24ykvs6fti2apuqazh/app.bsky.feed.post/3n45nvnm6m52q",
+        "handle": "laviezine.bsky.social",
+        "text": "How to beat NYC’s darkest days of the year in style — from steaming saunas to candlelit cocktail dens\n\nhttps://www.laviezine.com/1695708/how-to-beat-nycs-darkest-days-of-the-year-in-style-from-steaming-saunas-to-candlelit-cocktail-dens/\n\nThe darkest days of the year are here, and in New York’s …",
+        "created_at": "2026-12-08T10:40:03+00:00",
+        "source": "https://bsky.app/profile/laviezine.bsky.social/post/3n45nvnm6m52q",
+        "mapped_location": "New York, United States",
+        "precision_level": "state",
+        "location_text": "New York’s",
+        "confidence": 0.49,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.3
       }
     }
   ]

@@ -1,87 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-08T22:13:31.278625Z",
-    "total_pins": 13
+    "generated_at": "2026-12-09T06:53:20.877734Z",
+    "total_pins": 11
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.984,
-          40.755
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wme7jrnbtbfzsurmutdxpmnw/app.bsky.feed.post/3n426qd243r2f",
-        "handle": "howardweiss.bsky.social",
-        "text": "🗞️ New on NYC In Focus: NYC Right Now, 8:29 PM: Developing: Stabbing / knife in Midtown, Manhattan + 4 More\n\nNYPD radio reported a stabbing at West 42nd Street in Midtown, Manhattan, at 8:21 PM. Plus 4 more…\n\nRead the full story → https://nycinfocus.com/2026/12/06/nyc-right-now-dec-6-2026-8-29-pm/",
-        "created_at": "2026-12-07T01:30:42Z",
-        "source": "https://bsky.app/profile/howardweiss.bsky.social/post/3n426qd243r2f",
-        "mapped_location": "Midtown",
-        "precision_level": "address",
-        "location_text": "Midtown",
-        "confidence": 0.5,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.5,
-        "other_locations": "West 42nd Street"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.984,
-          40.755
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:wme7jrnbtbfzsurmutdxpmnw/app.bsky.feed.post/3n426qd243r2f",
-        "handle": "howardweiss.bsky.social",
-        "text": "🗞️ New on NYC In Focus: NYC Right Now, 8:29 PM: Developing: Stabbing / knife in Midtown, Manhattan + 4 More\n\nNYPD radio reported a stabbing at West 42nd Street in Midtown, Manhattan, at 8:21 PM. Plus 4 more…\n\nRead the full story → https://nycinfocus.com/2026/12/06/nyc-right-now-dec-6-2026-8-29-pm/",
-        "created_at": "2026-12-07T01:30:42Z",
-        "source": "https://bsky.app/profile/howardweiss.bsky.social/post/3n426qd243r2f",
-        "mapped_location": "West 42nd Street",
-        "precision_level": "address",
-        "location_text": "West 42nd Street",
-        "confidence": 0.44,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.3,
-        "other_locations": "Midtown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.075,
-          40.814
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:ugoqmdaxl4utnj4csujswwlj/app.bsky.feed.post/3n426qnskvd2x",
-        "handle": "athlonsports.bsky.social",
-        "text": "The New York Giants' offense sputtered in the second half of their 33-23 loss to the San Francisco 49ers on Sunday at MetLife Stadium.",
-        "created_at": "2026-12-07T01:30:53Z",
-        "source": "https://bsky.app/profile/athlonsports.bsky.social/post/3n426qnskvd2x",
-        "mapped_location": "MetLife Stadium",
-        "precision_level": "address",
-        "location_text": "MetLife Stadium",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -330,6 +253,31 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.993,
+          40.751
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xyd23sjowvcvs2voff5ru5zl/app.bsky.feed.post/3n47rnuepus27",
+        "handle": "lollioness.bsky.social",
+        "text": "Reminder; possession of a building does not confer office or power.  New Congressional members can be sworn in anywhere, like the diamond at Nationals Field, Madison Square Garden in New York or on Malibu Beach.  There is nothing in the Constitution or governmental rules saying otherwise.",
+        "created_at": "2026-12-09T06:52:39.686Z",
+        "source": "https://bsky.app/profile/lollioness.bsky.social/post/3n47rnuepus27",
+        "mapped_location": "Madison Square Garden",
+        "precision_level": "address",
+        "location_text": "Madison Square Garden",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
       }
     }
   ]

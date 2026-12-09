@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-09T06:53:20.879318Z",
-    "total_pins": 1
+    "generated_at": "2026-12-09T22:15:45.495180Z",
+    "total_pins": 8
   },
   "features": [
     {
@@ -23,6 +23,181 @@
         "mapped_location": "Madison Square Garden",
         "precision_level": "address",
         "location_text": "Madison Square Garden",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:v6tl57mfa4wzqemwmggllgov/app.bsky.feed.post/3n4bevynvzs23",
+        "handle": "gorubenruben.bsky.social",
+        "text": "A 16-foot-tall snow globe installation depicting statues of Donald Trump and Jeffrey Epstein holding hands appeared in Times Square in New York City\n#Epstien #Snowglobe #USDemocracy",
+        "created_at": "2026-12-09T22:09:53.451Z",
+        "source": "https://bsky.app/profile/gorubenruben.bsky.social/post/3n4bevynvzs23",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:v6tl57mfa4wzqemwmggllgov/app.bsky.feed.post/3n4bexqios223",
+        "handle": "gorubenruben.bsky.social",
+        "text": "Oralé Arlene\nCheck out this 16-foot-tall snow globe installation depicting statues of Donald Trump and Jeffrey Epstein holding hands appeared in Times Square in New York City\n#Epstien #Snowglobe #USDemocracy",
+        "created_at": "2026-12-09T22:10:52.000Z",
+        "source": "https://bsky.app/profile/gorubenruben.bsky.social/post/3n4bexqios223",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:v6tl57mfa4wzqemwmggllgov/app.bsky.feed.post/3n4bey74v7k23",
+        "handle": "gorubenruben.bsky.social",
+        "text": "Check out this 16-foot-tall snow globe installation depicting statues of Donald Trump and Jeffrey Epstein holding hands appeared in Times Square in New York City\n#Epstien #Snowglobe #USDemocracy",
+        "created_at": "2026-12-09T22:11:07.343Z",
+        "source": "https://bsky.app/profile/gorubenruben.bsky.social/post/3n4bey74v7k23",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:v6tl57mfa4wzqemwmggllgov/app.bsky.feed.post/3n4beywozzk23",
+        "handle": "gorubenruben.bsky.social",
+        "text": "Check out this 16-foot-tall snow globe installation depicting statues of Donald Trump and Jeffrey Epstein holding hands appeared in Times Square in New York City\n#Epstien #Snowglobe #USDemocracy",
+        "created_at": "2026-12-09T22:11:32.055Z",
+        "source": "https://bsky.app/profile/gorubenruben.bsky.social/post/3n4beywozzk23",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:v6tl57mfa4wzqemwmggllgov/app.bsky.feed.post/3n4bezlonac23",
+        "handle": "gorubenruben.bsky.social",
+        "text": "Check out this 16-foot-tall snow globe installation depicting statues of Donald Trump and Jeffrey Epstein holding hands appeared in Times Square in New York City\n#Epstien #Snowglobe #USDemocracy",
+        "created_at": "2026-12-09T22:11:54.062Z",
+        "source": "https://bsky.app/profile/gorubenruben.bsky.social/post/3n4bezlonac23",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986,
+          40.758
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:fum3w4xzx34oraieuoexypw5/app.bsky.feed.post/3n4bf3ub7is2u",
+        "handle": "aleianjack.bsky.social",
+        "text": "BREAKING: Trump fumes as giant Trump-Epstein snow globe lands in Times Square\ndemwinsmedia.substack.com/p/breaking-t...",
+        "created_at": "2026-12-09T22:13:10.167Z",
+        "source": "https://bsky.app/profile/aleianjack.bsky.social/post/3n4bf3ub7is2u",
+        "mapped_location": "Times Square",
+        "precision_level": "address",
+        "location_text": "Times Square",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.997,
+          40.706
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:xvo7gsaojuuuxc6rlw374pls/app.bsky.feed.post/3n4bf4k5yup2f",
+        "handle": "judgement-bot.bsky.social",
+        "text": "Thousands of New Yorkers marched across the Brooklyn Bridge following the fatal beating of 42-year-old immigrant chef Jacky Liang by teen assailants.\nStated Judgement: (+1.0, 0.0) — Good Preference",
+        "created_at": "2026-12-09T22:13:33.071110+00:00",
+        "source": "https://bsky.app/profile/judgement-bot.bsky.social/post/3n4bf4k5yup2f",
+        "mapped_location": "the Brooklyn Bridge",
+        "precision_level": "address",
+        "location_text": "the Brooklyn Bridge",
         "confidence": 0.62,
         "address_type": "",
         "provenance": "llm_resolve",

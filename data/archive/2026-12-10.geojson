@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-10T10:32:16.009170Z",
-    "total_pins": 1
+    "generated_at": "2026-12-11T03:51:30.054615Z",
+    "total_pins": 2
   },
   "features": [
     {
@@ -28,6 +28,31 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.984,
+          40.755
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:m7sa6jbzph2ln7a23ncy5g7f/app.bsky.feed.post/3n4eieucxos2d",
+        "handle": "chrissysea.bsky.social",
+        "text": "Over 50 bars in Midtown, Murray Hill and parts of the East Village are taking part.",
+        "created_at": "2026-12-11T03:49:52.656Z",
+        "source": "https://bsky.app/profile/chrissysea.bsky.social/post/3n4eieucxos2d",
+        "mapped_location": "Midtown",
+        "precision_level": "address",
+        "location_text": "Midtown",
+        "confidence": 0.5,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.5
       }
     }
   ]

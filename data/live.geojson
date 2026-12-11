@@ -1,35 +1,10 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-11T03:51:30.051471Z",
-    "total_pins": 10
+    "generated_at": "2026-12-11T20:18:50.609072Z",
+    "total_pins": 12
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.993,
-          40.751
-        ]
-      },
-      "properties": {
-        "post_uri": "at://did:plc:xyd23sjowvcvs2voff5ru5zl/app.bsky.feed.post/3n47rnuepus27",
-        "handle": "lollioness.bsky.social",
-        "text": "Reminder; possession of a building does not confer office or power.  New Congressional members can be sworn in anywhere, like the diamond at Nationals Field, Madison Square Garden in New York or on Malibu Beach.  There is nothing in the Constitution or governmental rules saying otherwise.",
-        "created_at": "2026-12-09T06:52:39.686Z",
-        "source": "https://bsky.app/profile/lollioness.bsky.social/post/3n47rnuepus27",
-        "mapped_location": "Madison Square Garden",
-        "precision_level": "address",
-        "location_text": "Madison Square Garden",
-        "confidence": 0.62,
-        "address_type": "",
-        "provenance": "llm_resolve",
-        "borough_conflict": false,
-        "specificity_score": 0.9
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -253,6 +228,81 @@
         "provenance": "llm_resolve",
         "borough_conflict": false,
         "specificity_score": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8283132,
+          40.7135078
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:qvoqbrrn4gxkskr7vqd45rdq/app.bsky.feed.post/3n4g7cumltk2s",
+        "handle": "ericstephen.bsky.social",
+        "text": "Paper Tiger, set in Queens in 1986, had a Mets-Expos game on the TV at some point",
+        "created_at": "2026-12-11T20:13:01.663Z",
+        "source": "https://bsky.app/profile/ericstephen.bsky.social/post/3n4g7cumltk2s",
+        "mapped_location": "Queens, Queens County, New York, United States",
+        "precision_level": "state",
+        "location_text": "Queens",
+        "confidence": 0.43,
+        "address_type": "administrative",
+        "provenance": "llm_query",
+        "borough_conflict": false,
+        "specificity_score": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.877,
+          40.843
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:3p7uuaszvtif5cizmh3ofuec/app.bsky.feed.post/3n4g7egvp6t25",
+        "handle": "angelothebroker.bsky.social",
+        "text": "Comment “Home” For Rent $2195, Mini loft, 1 bath, hd/wd floors, elevator, laundry, Pelham Parkway Bronx NYC. Feb 1st 2027, 16-32 month lease. #architecture #interiordesign #design #bronx #realestate",
+        "created_at": "2026-12-11T20:13:53.833314579Z",
+        "source": "https://bsky.app/profile/angelothebroker.bsky.social/post/3n4g7egvp6t25",
+        "mapped_location": "Pelham Parkway Bronx NYC",
+        "precision_level": "address",
+        "location_text": "Pelham Parkway Bronx NYC",
+        "confidence": 0.44,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.997,
+          40.706
+        ]
+      },
+      "properties": {
+        "post_uri": "at://did:plc:gh254rimuujtpiuvrsk4vgyo/app.bsky.feed.post/3n4g7fh3dc72a",
+        "handle": "lizardky.bsky.social",
+        "text": "So were the Apollo landing, the Brooklyn Bridge, and the Pyramids.\n\nBut LLMs are a *quantitative* step, not a *qualitative* one. It's just another tool, and the debate is if the tool is useful enough to justify the resources (including time, attention and opportunity costs) to justify it.",
+        "created_at": "2026-12-11T20:14:27.870Z",
+        "source": "https://bsky.app/profile/lizardky.bsky.social/post/3n4g7fh3dc72a",
+        "mapped_location": "the Brooklyn Bridge",
+        "precision_level": "address",
+        "location_text": "the Brooklyn Bridge",
+        "confidence": 0.62,
+        "address_type": "",
+        "provenance": "llm_resolve",
+        "borough_conflict": false,
+        "specificity_score": 0.9
       }
     }
   ]
